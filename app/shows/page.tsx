@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import ShowRow from "@/components/ShowRow";
 import { getShows } from "@/lib/bandsintown";
 
@@ -17,6 +18,29 @@ export default async function ShowsPage() {
       </div>
 
       <div className="h-12" />
+
+      <div className="mb-12 w-full">
+        <Image
+          src="/img/live-truco.jpg"
+          alt="Electric Circus performing live on a blue-lit stage"
+          width={1600}
+          height={1066}
+          priority
+          className="block w-full h-auto"
+          style={{ filter: "saturate(0.85) contrast(1.05)" }}
+        />
+        <p className="mt-3 text-xs italic opacity-60">
+          Photo by{" "}
+          <a
+            href="https://www.instagram.com/thetrucoexperience/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:opacity-80"
+          >
+            thetrucoexperience
+          </a>
+        </p>
+      </div>
 
       {source === "past" && (
         <div className="mb-5 text-center">
